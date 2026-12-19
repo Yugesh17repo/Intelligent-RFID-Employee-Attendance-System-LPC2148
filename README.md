@@ -1,4 +1,4 @@
-# 🪪 Intelligent RFID-Based Employee Attendance, Work-Hour Calculation and Reporting System
+Intelligent RFID-Based Employee Attendance, Work-Hour Calculation and Reporting System
 
 **Attendify-RFID: tap a card, get an IN/OUT record with a time stamp.** An LPC2148 reads the RFID card, adds the RTC date and time, and sends it to a Linux PC that keeps the attendance in a CSV file and calculates the working hours.
 
